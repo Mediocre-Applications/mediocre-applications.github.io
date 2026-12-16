@@ -21,6 +21,12 @@ minimal-launcher/
   screenshots/*.png     phone screenshots shown on the app page
   privacy/index.html    Mediocre Minimal Launcher — privacy policy
   terms/index.html      Mediocre Minimal Launcher — terms of service
+live-wallpapers/
+  index.html            Mediocre Minimal Live Wallpapers — app page
+  icon.png              app icon, used by the app page and the landing card
+  screenshots/*.jpg     phone screenshots shown on the app page
+  privacy/index.html    Mediocre Minimal Live Wallpapers — privacy policy
+  terms/index.html      Mediocre Minimal Live Wallpapers — terms of service
 bit-pet-climber/
   privacy/index.html    Bit Pet Climber — privacy policy (Google Play)
   terms/index.html      Bit Pet Climber — terms of service (Google Play)
@@ -39,6 +45,7 @@ Each app gets its own top-level folder. Stable URLs to paste into Play Console:
 |---|---|
 | Todo for Home Assistant | `https://mediocre-applications.github.io/hass-todo/privacy/` |
 | Mediocre Minimal Launcher | `https://mediocre-applications.github.io/minimal-launcher/privacy/` |
+| Mediocre Minimal Live Wallpapers | `https://mediocre-applications.github.io/live-wallpapers/privacy/` |
 | NEON HALO (Google Play) | `https://mediocre-applications.github.io/neon-halo/privacy/` |
 | NEON HALO (App Store) | `https://mediocre-applications.github.io/neon-halo/privacy/app-store/` |
 
@@ -52,6 +59,7 @@ to it; when an app gains purchases or a new service, update both.
 |---|---|
 | Todo for Home Assistant | `https://mediocre-applications.github.io/hass-todo/terms/` |
 | Mediocre Minimal Launcher | `https://mediocre-applications.github.io/minimal-launcher/terms/` |
+| Mediocre Minimal Live Wallpapers | `https://mediocre-applications.github.io/live-wallpapers/terms/` |
 | NEON HALO (Google Play) | `https://mediocre-applications.github.io/neon-halo/terms/` |
 | Bit Pet Climber (Google Play) | `https://mediocre-applications.github.io/bit-pet-climber/terms/` |
 
