@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mediocre Minimal Live Wallpapers</title>
+    <meta name="description" content="Live wallpapers for Android launchers that show your apps as a list. Two are free, the rest are one-time purchases. No ads and no subscription." />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#120c24" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Mediocre Applications" />
+    <meta property="og:url" content="https://mediocre-applications.github.io/live-wallpapers/" />
+    <meta property="og:title" content="Mediocre Minimal Live Wallpapers" />
+    <meta property="og:description" content="Live wallpapers for Android launchers that show your apps as a list. Two are free, the rest are one-time purchases. No ads and no subscription." />
+    <meta property="og:image" content="https://mediocre-applications.github.io/live-wallpapers/icon.png" />
+    <link rel="canonical" href="https://mediocre-applications.github.io/live-wallpapers/" />
+    <link rel="icon" type="image/png" href="./icon.png" />
+    <style>
+      :root {
+        --bg: #120c24;
+        --surface: #1e1638;
+        --border: #35285c;
+        --text: #f1ecf8;
+        --muted: #a99fc4;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        margin: 0;
+        background: var(--bg);
+        background-image: radial-gradient(
+          120% 80% at 50% -10%,
+          #35205f 0%,
+          var(--bg) 60%
+        );
+        color: var(--text);
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+      }
+      .wrap {
+        max-width: 880px;
+        margin: 0 auto;
+        padding: 0 24px;
+      }
+
+      header {
+        text-align: center;
+        padding: 88px 24px 64px;
+      }
+      header img.icon {
+        width: 96px;
+        height: 96px;
+        border-radius: 22px;
+        box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+      }
+      header h1 {
+        font-size: 2.1rem;
+        margin: 24px 0 8px;
+        letter-spacing: -0.02em;
+      }
+      header p.tagline {
+        font-size: 1.15rem;
+        color: var(--muted);
+        margin: 0 auto;
+        max-width: 30ch;
+      }
+      header .soon {
+        margin: 24px 0 0;
+        color: var(--muted);
+      }
+      .install {
+        display: inline-block;
+        margin-top: 28px;
+        padding: 13px 28px;
+        border-radius: 999px;
+        background: var(--text);
+        color: var(--bg);
+        font-weight: 600;
+        text-decoration: none;
+      }
+
+      section {
+        padding: 40px 0;
+      }
+      h2 {
+        font-size: 1.35rem;
+        margin: 0 0 28px;
+        letter-spacing: -0.01em;
+      }
+
+      .features {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        gap: 16px;
+      }
+      .feature {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 14px;
+        padding: 20px 22px;
+      }
+      .feature h3 {
+        margin: 0 0 6px;
+        font-size: 1rem;
+      }
+      .feature p {
+        margin: 0;
+        font-size: 0.92rem;
+        color: var(--muted);
+      }
+
+      .feature a {
+        color: inherit;
+      }
+      .wallpapers {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 28px 20px;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+      .wallpapers li {
+        width: calc((100% - 60px) / 4);
+      }
+      .wallpapers img {
+        display: block;
+        width: 100%;
+        height: auto;
+        border-radius: 18px;
+        border: 1px solid var(--border);
+        box-shadow: 0 8px 28px rgba(0, 0, 0, 0.35);
+      }
+      .wallpapers h3 {
+        margin: 14px 0 0;
+        font-size: 1rem;
+      }
+      .wallpapers p {
+        margin: 2px 0 0;
+        font-size: 0.88rem;
+        color: var(--muted);
+      }
+      .free {
+        margin-left: 6px;
+        padding: 2px 8px;
+        border-radius: 999px;
+        background: var(--border);
+        font-size: 0.75rem;
+        font-weight: 600;
+        white-space: nowrap;
+      }
+      @media (max-width: 640px) {
+        .wallpapers {
+          gap: 24px 16px;
+        }
+        .wallpapers li {
+          width: calc((100% - 16px) / 2);
+        }
+      }
+
+      footer {
+        text-align: center;
+        padding: 56px 24px 72px;
+        border-top: 1px solid var(--border);
+        margin-top: 32px;
+        color: var(--muted);
+        font-size: 0.92rem;
+      }
+      footer a {
+        color: var(--text);
+        text-decoration: none;
+      }
+      footer a:hover {
+        text-decoration: underline;
+      }
+      footer .links {
+        margin-bottom: 16px;
+      }
+      footer .links a {
+        margin: 0 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <img class="icon" src="./icon.png" alt="Mediocre Minimal Live Wallpapers icon" />
+      <h1>Mediocre Minimal Live Wallpapers</h1>
+      <p class="tagline">Live wallpapers for list launchers.</p>
+      <!-- When the app is live on Google Play, replace the next line with:
+      <a class="install" href="https://play.google.com/store/apps/details?id=dk.antontanderup.MediocreMinimalLiveWallpapers">Get it on Google Play</a> -->
+      <p class="soon">Coming to Google Play.</p>
+    </header>
+
+    <div class="wrap">
+      <section>
+        <h2>The wallpapers</h2>
+        <ul class="wallpapers">
+          <li>
+            <img
+              src="./screenshots/01-moon.jpg"
+              alt="Violet Moon behind a list of apps"
+              width="720"
+              height="1600"
+              decoding="async"
+            />
+            <h3>Violet Moon <span class="free">Free</span></h3>
+          </li>
+          <li>
+            <img
+              src="./screenshots/07-ridge.jpg"
+              alt="Quiet Ridge at sunset behind a list of apps"
+              width="720"
+              height="1600"
+              decoding="async"
+            />
+            <h3>Quiet Ridge <span class="free">Free</span></h3>
+            <p>The light changes with the time of day.</p>
+          </li>
+          <li>
+            <img
+              src="./screenshots/02-giant.jpg"
+              alt="Ringed Giant behind a list of apps"
+              width="720"
+              height="1600"
+              decoding="async"
+            />
+            <h3>Ringed Giant</h3>
+          </li>
+          <li>
+            <img
+              src="./screenshots/03-aurora.jpg"
+              alt="Northern Lights behind a list of apps"
+              width="720"
+              height="1600"
+              decoding="async"
+            />
+            <h3>Northern Lights</h3>
+          </li>
+          <li>
+            <img
+              src="./screenshots/04-rain.jpg"
+              alt="Night Rain behind a list of apps"
+              width="720"
+              height="1600"
+              loading="lazy"
+              decoding="async"
+            />
+            <h3>Night Rain</h3>
+          </li>
+          <li>
+            <img
+              src="./screenshots/05-dunes.jpg"
+              alt="Morning Dunes behind a list of apps"
+              width="720"
+              height="1600"
+              loading="lazy"
+              decoding="async"
+            />
+            <h3>Morning Dunes</h3>
+            <p>For light themes.</p>
+          </li>
+          <li>
+            <img
+              src="./screenshots/06-snow-dark.jpg"
+              alt="First Snow in dark mode behind a list of apps"
+              width="720"
+              height="1600"
+              loading="lazy"
+              decoding="async"
+            />
+            <h3>First Snow</h3>
+            <p>Day in light mode, night in dark mode.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Good to know</h2>
+        <div class="features">
+          <div class="feature">
+            <h3>Launchers</h3>
+            <p>
+              Made for <a href="/minimal-launcher/">Mediocre Minimal Launcher</a>. Works well with other list
+              launchers too, like Niagara Launcher and Olauncher.
+            </p>
+          </div>
+          <div class="feature">
+            <h3>List on the right?</h3>
+            <p>Flip the wallpaper in the settings.</p>
+          </div>
+          <div class="feature">
+            <h3>Try before you buy</h3>
+            <p>You can watch every wallpaper live in the app first.</p>
+          </div>
+          <div class="feature">
+            <h3>Pay once</h3>
+            <p>Buy one, or all of them and get future ones too. There is no subscription.</p>
+          </div>
+          <div class="feature">
+            <h3>Battery</h3>
+            <p>It stops when you can’t see the wallpaper, and stands still in battery saver.</p>
+          </div>
+          <div class="feature">
+            <h3>Privacy</h3>
+            <p>No ads, no tracking and no account.</p>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>How they’re made</h2>
+        <div class="features">
+          <div class="feature">
+            <h3>Generated with AI</h3>
+            <p>
+              The landscapes, the city lights in Night Rain and the nebula behind Violet Moon come from the image
+              model FLUX.1 [schnell]. Depth Anything V2 then estimates how far away things are in the landscapes,
+              which the mist and the tilt effect use.
+            </p>
+          </div>
+          <div class="feature">
+            <h3>Calculated</h3>
+            <p>
+              The moon and Ringed Giant don’t come from an image model. The moon’s craters are simulated, and the
+              planet, its rings and its moons are computed as you watch.
+            </p>
+          </div>
+          <div class="feature">
+            <h3>Drawn live</h3>
+            <p>
+              The app’s own graphics code adds the movement on your phone: raindrops, snow, mist and northern lights.
+            </p>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <footer>
+      <div class="links">
+        <a href="/">Mediocre Applications</a>
+        <a href="./privacy/">Privacy Policy</a>
+        <a href="./terms/">Terms of Service</a>
+        <a href="mailto:anton@adamsen.io">Contact</a>
+      </div>
+      <div>&copy; 2026 Anton Tanderup Adamsen</div>
+    </footer>
+  </body>
+</html>
