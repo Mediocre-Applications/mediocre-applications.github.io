@@ -117,26 +117,51 @@
       .feature a {
         color: inherit;
       }
-      .shots {
+      .wallpapers {
         display: flex;
-        gap: 18px;
-        overflow-x: auto;
-        padding: 4px 4px 20px;
-        scroll-snap-type: x mandatory;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 28px 20px;
+        margin: 0;
+        padding: 0;
+        list-style: none;
       }
-      .shots:focus-visible {
-        outline: 2px solid var(--muted);
-        outline-offset: 6px;
-        border-radius: 22px;
+      .wallpapers li {
+        width: calc((100% - 60px) / 4);
       }
-      .shots img {
-        height: 460px;
-        width: auto;
-        border-radius: 20px;
+      .wallpapers img {
+        display: block;
+        width: 100%;
+        height: auto;
+        border-radius: 18px;
         border: 1px solid var(--border);
         box-shadow: 0 8px 28px rgba(0, 0, 0, 0.35);
-        scroll-snap-align: center;
-        flex: 0 0 auto;
+      }
+      .wallpapers h3 {
+        margin: 14px 0 0;
+        font-size: 1rem;
+      }
+      .wallpapers p {
+        margin: 2px 0 0;
+        font-size: 0.88rem;
+        color: var(--muted);
+      }
+      .free {
+        margin-left: 6px;
+        padding: 2px 8px;
+        border-radius: 999px;
+        background: var(--border);
+        font-size: 0.75rem;
+        font-weight: 600;
+        white-space: nowrap;
+      }
+      @media (max-width: 640px) {
+        .wallpapers {
+          gap: 24px 16px;
+        }
+        .wallpapers li {
+          width: calc((100% - 16px) / 2);
+        }
       }
 
       footer {
@@ -153,6 +178,9 @@
       }
       footer a:hover {
         text-decoration: underline;
+      }
+      footer p {
+        margin: 0 0 4px;
       }
       footer .links {
         margin-bottom: 16px;
@@ -174,90 +202,85 @@
 
     <div class="wrap">
       <section>
-        <h2>Screenshots</h2>
-        <div class="shots" tabindex="0" role="region" aria-label="Screenshots">
-          <img
-            src="./screenshots/01-moon.jpg"
-            alt="Violet Moon behind a list of apps"
-            width="720"
-            height="1600"
-            decoding="async"
-          />
-          <img
-            src="./screenshots/02-giant.jpg"
-            alt="Ringed Giant behind a list of apps"
-            width="720"
-            height="1600"
-            loading="lazy"
-            decoding="async"
-          />
-          <img
-            src="./screenshots/03-aurora.jpg"
-            alt="Northern Lights behind a list of apps"
-            width="720"
-            height="1600"
-            loading="lazy"
-            decoding="async"
-          />
-          <img
-            src="./screenshots/04-rain.jpg"
-            alt="Night Rain behind a list of apps"
-            width="720"
-            height="1600"
-            loading="lazy"
-            decoding="async"
-          />
-          <img
-            src="./screenshots/05-dunes.jpg"
-            alt="Morning Dunes behind a list of apps"
-            width="720"
-            height="1600"
-            loading="lazy"
-            decoding="async"
-          />
-          <img
-            src="./screenshots/06-snow-dark.jpg"
-            alt="First Snow in dark mode behind a list of apps"
-            width="720"
-            height="1600"
-            loading="lazy"
-            decoding="async"
-          />
-        </div>
-      </section>
-
-      <section>
         <h2>The wallpapers</h2>
-        <div class="features">
-          <div class="feature">
-            <h3>Violet Moon (free)</h3>
-            <p>A big violet moon that turns slowly.</p>
-          </div>
-          <div class="feature">
-            <h3>Quiet Ridge (free)</h3>
-            <p>Misty mountains. The light changes with the time of day.</p>
-          </div>
-          <div class="feature">
-            <h3>Night Rain</h3>
-            <p>Rain on a window at night.</p>
-          </div>
-          <div class="feature">
-            <h3>Northern Lights</h3>
-            <p>Northern lights above mountains and a lake.</p>
-          </div>
-          <div class="feature">
+        <ul class="wallpapers">
+          <li>
+            <img
+              src="./screenshots/01-moon.jpg"
+              alt="Violet Moon behind a list of apps"
+              width="720"
+              height="1600"
+              decoding="async"
+            />
+            <h3>Violet Moon <span class="free">Free</span></h3>
+          </li>
+          <li>
+            <img
+              src="./screenshots/07-ridge.jpg"
+              alt="Quiet Ridge at sunset behind a list of apps"
+              width="720"
+              height="1600"
+              decoding="async"
+            />
+            <h3>Quiet Ridge <span class="free">Free</span></h3>
+            <p>The light changes with the time of day.</p>
+          </li>
+          <li>
+            <img
+              src="./screenshots/02-giant.jpg"
+              alt="Ringed Giant behind a list of apps"
+              width="720"
+              height="1600"
+              decoding="async"
+            />
             <h3>Ringed Giant</h3>
-            <p>A big planet with rings and two small moons.</p>
-          </div>
-          <div class="feature">
+          </li>
+          <li>
+            <img
+              src="./screenshots/03-aurora.jpg"
+              alt="Northern Lights behind a list of apps"
+              width="720"
+              height="1600"
+              decoding="async"
+            />
+            <h3>Northern Lights</h3>
+          </li>
+          <li>
+            <img
+              src="./screenshots/04-rain.jpg"
+              alt="Night Rain behind a list of apps"
+              width="720"
+              height="1600"
+              loading="lazy"
+              decoding="async"
+            />
+            <h3>Night Rain</h3>
+          </li>
+          <li>
+            <img
+              src="./screenshots/05-dunes.jpg"
+              alt="Morning Dunes behind a list of apps"
+              width="720"
+              height="1600"
+              loading="lazy"
+              decoding="async"
+            />
             <h3>Morning Dunes</h3>
-            <p>Desert dunes and moving clouds. Goes with a light theme.</p>
-          </div>
-          <div class="feature">
+            <p>For light themes.</p>
+          </li>
+          <li>
+            <img
+              src="./screenshots/06-snow-dark.jpg"
+              alt="First Snow in dark mode behind a list of apps"
+              width="720"
+              height="1600"
+              loading="lazy"
+              decoding="async"
+            />
             <h3>First Snow</h3>
-            <p>A forest in snowy weather. Day in light mode, night in dark mode.</p>
-          </div>
-        </div>
+            <p>Day in light mode, night in dark mode.</p>
+          </li>
+        </ul>
       </section>
 
       <section>
@@ -290,10 +313,6 @@
             <h3>Privacy</h3>
             <p>No ads, no tracking and no account.</p>
           </div>
-          <div class="feature">
-            <h3>The pictures</h3>
-            <p>Made with AI on my own computer. The app animates them on your phone.</p>
-          </div>
         </div>
       </section>
     </div>
@@ -305,6 +324,7 @@
         <a href="./terms/">Terms of Service</a>
         <a href="mailto:anton@adamsen.io">Contact</a>
       </div>
+      <p>The pictures are made with AI on my own computer.</p>
       <div>&copy; 2026 Anton Tanderup Adamsen</div>
     </footer>
   </body>
